@@ -1,0 +1,18 @@
+[
+  {
+    "title": "AI 창업 지원사업 2026",
+    "provider": "중소벤처기업부",
+    "target": "스타트업",
+    "end_date": "2026-05-10",
+    "url": "https://example.com/a",
+    "expected_visible": true
+  },
+  {
+    "title": "AI 경진대회 2025",
+    "provider": "어떤기관",
+    "target": "학생",
+    "end_date": "2025-11-01",
+    "url": "https://example.com/b",
+    "expected_visible": false
+  }
+]
